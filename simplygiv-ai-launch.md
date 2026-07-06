@@ -22,7 +22,7 @@ SimplyGiv AI supports nonprofit organizations, churches, educational institution
 
 The launch represents the company's continued investment in AI-driven fundraising technology focused on helping organizations maximize donor engagement and fundraising outcomes.
 
-Organizations can learn more and begin a free trial by visiting [SimplyGiv.com](https://www.simplygiv.com).
+Organizations can learn more and begin a free trial by visiting SimplyGiv.com.
 
 ## About SimplyGiv
 
